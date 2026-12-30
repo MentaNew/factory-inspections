@@ -69,6 +69,16 @@ report pages ──> ingest ──> extract findings ──> validate / score co
 - Evals: gold set size and labelling, metrics per field, review-queue metrics.
 - v1 scope (one region? one sector? one year?) and what makes it a success.
 
+## Input from the stress test (2026-12-30, not decided)
+
+Another agent reviewed the 7 builds and kept this one. Its advice:
+- Scope the crawl to 1-2 départements, so most of the time goes to extraction, confidence scoring and the review queue, not scraping.
+- Write the repo like a client case study: messy data, a real constraint, measured before/after numbers, an honest log of what broke.
+- Consider ending with a hardening sprint (timeouts, caching, regression tests) and measuring it.
+- If possible, find one real user (e.g. someone in insurance or due diligence) for feedback.
+
+Full note: `agent-vault/Agent/reports/FDE builds stress test (2026-12-30).md`.
+
 ## Risks and open questions
 
 - **Bulk access to reports is unconfirmed** (go/no-go, see `docs/data-sources.md`).
